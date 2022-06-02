@@ -1,4 +1,4 @@
-Welcome to the lxi-tools wiki!
+Welcome to the **[lxi-tools](https://github.com/lxi-tools/lxi-tools/)** wiki!
 
 ## Supported devices
 
