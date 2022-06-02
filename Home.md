@@ -2,7 +2,7 @@ Welcome to the lxi-tools wiki!
 
 ## Supported devices
 
-Please refer to the [tested instruments list](https://github.com/lxi-tools/lxi-tools/#4-tested-instruments). 
+Any LXI device *should* work with **lxi-tools**. For reports of successfully tested devices, please refer to the [tested instruments list](https://github.com/lxi-tools/lxi-tools/#4-tested-instruments). 
 
 ## Additional instrument information
 
