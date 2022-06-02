@@ -11,6 +11,9 @@ Organised by manufacturer and product series.
 ### Fluke
  * [8840A series](https://github.com/lxi-tools/lxi-tools/wiki/Fluke-8840A-series)
 
+### Hameg
+ * [HMO2000 series](https://github.com/lxi-tools/lxi-tools/wiki/Hameg-HMO2000-series)
+
 ### Keysight
 
  * [DSOX1200A-G series](https://github.com/lxi-tools/lxi-tools/wiki/Keysight-DSOX1200A-G-series)
