@@ -9,14 +9,14 @@ Any LXI certified or compatible device *should* work with **lxi-tools**. For rep
 Organised by manufacturer and product series.
 
 ### Fluke
- * [8840A](https://github.com/lxi-tools/lxi-tools/wiki/Fluke-8840A-series)
+ * [8840A series](https://github.com/lxi-tools/lxi-tools/wiki/Fluke-8840A-series)
 
 ### Keysight
 
- * [DSOX1200A-G](https://github.com/lxi-tools/lxi-tools/wiki/Keysight-DSOX1200A-G-series)
- * [InfiniiVision 1000 X](https://github.com/lxi-tools/lxi-tools/wiki/Keysight-InfiniiVision-1000-X-series)
- * [InfiniiVision 3000T X](https://github.com/lxi-tools/lxi-tools/wiki/Keysight-InfiniiVision-3000T-X-series)
- * [InfiniiVision 4000 X](https://github.com/lxi-tools/lxi-tools/wiki/Keysight-InfiniiVision-4000-X-series)
+ * [DSOX1200A-G series](https://github.com/lxi-tools/lxi-tools/wiki/Keysight-DSOX1200A-G-series)
+ * [InfiniiVision 1000 X series](https://github.com/lxi-tools/lxi-tools/wiki/Keysight-InfiniiVision-1000-X-series)
+ * [InfiniiVision 3000T X series](https://github.com/lxi-tools/lxi-tools/wiki/Keysight-InfiniiVision-3000T-X-series)
+ * [InfiniiVision 4000 X series](https://github.com/lxi-tools/lxi-tools/wiki/Keysight-InfiniiVision-4000-X-series)
 
 ### Rigol
 
