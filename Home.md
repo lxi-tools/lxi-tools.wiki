@@ -38,3 +38,12 @@ Organised by manufacturer and product series.
  * [DSG800 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-DSG800-series)
  * [DSG3000 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-DSG3000-series)
  * [MSO5000 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-MSO5000-series)
+
+### Siglent
+
+ * [SDG5000 series](https://github.com/lxi-tools/lxi-tools/wiki/Siglent-SDG5000-series)
+ * [SDM3045X series](https://github.com/lxi-tools/lxi-tools/wiki/Siglent-SDM3045X-series)
+ * [SDS1000CML-CNL series](https://github.com/lxi-tools/lxi-tools/wiki/Siglent-SDS1000CML-CNL-series)
+ * [SDS2000X series](https://github.com/lxi-tools/lxi-tools/wiki/Siglent-SDS2000X-series)
+ * [SHS800 series](https://github.com/lxi-tools/lxi-tools/wiki/Siglent-SHS800-series)
+ * [SPD3303X series](https://github.com/lxi-tools/lxi-tools/wiki/Siglent-SPD3303X-series)
