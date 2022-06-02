@@ -8,6 +8,9 @@ Any LXI certified or compatible device *should* work with **lxi-tools**. For rep
 
 Organised by manufacturer and product series.
 
+### Fluke
+ * [8840A](https://github.com/lxi-tools/lxi-tools/wiki/Fluke-8840A-series)
+
 ### Keysight
 
  * [DSOX1200A-G](https://github.com/lxi-tools/lxi-tools/wiki/Keysight-DSOX1200A-G-series)
