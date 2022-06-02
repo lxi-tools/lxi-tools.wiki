@@ -8,6 +8,13 @@ Any LXI device *should* work with **lxi-tools**. For reports of successfully tes
 
 Organised by manufacturer and product series.
 
+### Keysight
+
+ * [DSOX1200A-G](https://github.com/lxi-tools/lxi-tools/wiki/Keysight-DSOX1200A-G-series)
+ * [InfiniiVision 1000 X](https://github.com/lxi-tools/lxi-tools/wiki/Keysight-InfiniiVision-1000-X-series)
+ * [InfiniiVision 3000T X](https://github.com/lxi-tools/lxi-tools/wiki/Keysight-InfiniiVision-3000T-X-series)
+ * [InfiniiVision 4000 X](https://github.com/lxi-tools/lxi-tools/wiki/Keysight-InfiniiVision-4000-X-series)
+
 ### Rigol
 
  * [DG800 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-DG800-series)
