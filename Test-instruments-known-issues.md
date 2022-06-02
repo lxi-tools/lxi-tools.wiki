@@ -1,15 +1,5 @@
 ## Rigol
 
-### DS1074Z+ (and possibly others)
-
-#### LXI timeouts
-
- * **Symptom:** LXI connects but fails to function as expected, generating errors and timeouts. Cryptic errors may be displayed on the scope screen.
- * **Solution:** Unplug the USB cable and restart the scope.
- * **Hypothesis:** System firmware supports either USB or LAN based remote control, not both simultaneously. This does not appear to be documented anywhere.
- * **Affected devices:**
-   * `RIGOL TECHNOLOGIES,DS1104Z Plus,x,00.04.05.SP2` (Board version 2.1.4)
-
 ### DP832
 
 #### Ethernet latency
@@ -20,3 +10,14 @@
  * **Hypothesis:** System firmware includes interrupt-driven housekeeping routines that periodically block the rapid servicing of ethernet traffic.
  * **Affected devices:**
    * `RIGOL TECHNOLOGIES,DP832,x,00.01.16`
+
+
+### DS1074Z+ (and possibly others)
+
+#### LXI timeouts
+
+ * **Symptom:** LXI connects but fails to function as expected, generating errors and timeouts. Cryptic errors may be displayed on the scope screen.
+ * **Solution:** Unplug the USB cable and restart the scope.
+ * **Hypothesis:** System firmware supports either USB or LAN based remote control, not both simultaneously. This does not appear to be documented anywhere.
+ * **Affected devices:**
+   * `RIGOL TECHNOLOGIES,DS1104Z Plus,x,00.04.05.SP2` (Board version 2.1.4)
