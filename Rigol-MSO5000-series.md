@@ -1,5 +1,12 @@
 ## Known issues
 
+### Firmware phones home
+
+ * __Issue:__ Delays booting when firmware starts. Firmware "phones home".
+ * __Resolutions:__
+   * Keep the device offline (safest).
+   * Configure your network to firewall / null route the device.
+
 ## SCPI commands
 
 ```
