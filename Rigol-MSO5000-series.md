@@ -1,6 +1,9 @@
 ## Known issues
 
- * None reported. Feel free to add your own observations.
+### Update rate
+
+ * Issue: [Reportedly](https://www.eevblog.com/forum/testgear/lists-of-rigol-scpi-commands/msg2472435/?topicseen#msg2472435) "the update rate of the mso5000 is not fast as the specification".
+ * Resolution: None known.
 
 ## SCPI commands
 
