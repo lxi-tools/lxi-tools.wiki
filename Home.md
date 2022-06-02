@@ -1,1 +1,30 @@
 Welcome to the lxi-tools wiki!
+
+## Supported devices
+
+Please refer to the [tested instruments list](https://github.com/lxi-tools/lxi-tools/#4-tested-instruments). 
+
+## Additional instrument information
+
+Organised by manufacturer and product series.
+
+### Rigol
+
+ * [DG800 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-DG800-series)
+ * [DG1000 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-DG1000-series)
+ * [DG4000 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-DG4000-series)
+ * [DG5000 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-DG5000-series)
+ * [DL3000 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-DL3000-series)
+ * [DM3058 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-DM3058-series)
+ * [DM3068 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-DM3068-series)
+ * [DP800 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-DP800-series)
+ * [DS1000Z series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-DS1000Z-series)
+ * [DS2000 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-DS2000-series)
+ * [DS4000 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-DS4000-series)
+ * [DS6000 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-DS6000-series)
+ * [DS7000 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-DS7000-series)
+ * [DSA800 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-DSA800-series)
+ * [DSA1000 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-DSA1000-series)
+ * [DSG800 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-DSG800-series)
+ * [DSG3000 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-DSG3000-series)
+ * [MSO5000 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-MSO5000-series)
