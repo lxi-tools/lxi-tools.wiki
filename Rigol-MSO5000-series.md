@@ -1,8 +1,9 @@
 ## Known issues
 
-### Firmware phones home
+### Slow boot as firmware phones home
 
- * __Issue:__ Delays booting when firmware starts. Firmware "phones home".
+ * __Issue:__ According to [this trusted report](https://www.eevblog.com/forum/testgear/hacking-the-rigol-mso5000-series-oscilloscopes/msg2634915/#msg2634915), network access delays booting when the firmware starts. The firmware "phones home".
+ * __Impact:__ Security and privacy issue. Time wasting issue.
  * __Resolutions:__
    * Keep the device offline (safest).
    * Configure your network to firewall / null route the device.
