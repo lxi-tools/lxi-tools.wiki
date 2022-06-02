@@ -1,4 +1,6 @@
-### Rigol DS1074Z+ (and possibly others)
+## Rigol
+
+### DS1074Z+ (and possibly others)
 
 #### LXI timeouts
 
@@ -8,7 +10,7 @@
  * **Affected devices:**
    * `RIGOL TECHNOLOGIES,DS1104Z Plus,DS1ZC242001706,00.04.05.SP2`
 
-### Rigol DP832
+### DP832
 
 #### Ethernet latency
 
