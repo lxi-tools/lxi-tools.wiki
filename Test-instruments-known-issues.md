@@ -17,5 +17,6 @@
  * **Symptom:** Ethernet latency spikes by 30-50ms regularly.
  * **Replicate:** `ping -i 0.2 ${psu-ip}`
  * **Solution:** None found.
+ * **Hypothesis:** System firmware includes interrupt-driven housekeeping routines that periodically block the rapid servicing of ethernet traffic.
  * **Affected devices:**
    * `RIGOL TECHNOLOGIES,DP832,DP8C233203778,00.01.16`
