@@ -12,7 +12,12 @@ Organised by manufacturer and product series.
  * [8840A series](https://github.com/lxi-tools/lxi-tools/wiki/Fluke-8840A-series)
 
 ### Hameg
+
  * [HMO2000 series](https://github.com/lxi-tools/lxi-tools/wiki/Hameg-HMO2000-series)
+
+### Hantek
+
+ * [Hantek DSO4000 series](https://github.com/lxi-tools/lxi-tools/wiki/Hantek-DSO4000-series)
 
 ### Keysight
 
