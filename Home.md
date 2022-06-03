@@ -42,6 +42,10 @@ Organised by manufacturer and product series.
  * [DSG3000 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-DSG3000-series)
  * [MSO5000 series](https://github.com/lxi-tools/lxi-tools/wiki/Rigol-MSO5000-series)
 
+### Rohde & Schwarz
+
+ * [Rohde & Schwarz SCPI programming manuals](https://www.rohde-schwarz.com/us/manual/remote-control-via-scpi-manuals-gb1_78701-1090624.html)
+
 ### Siglent
 
  * [SDG5000 series](https://github.com/lxi-tools/lxi-tools/wiki/Siglent-SDG5000-series)
