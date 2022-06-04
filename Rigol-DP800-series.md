@@ -1,5 +1,13 @@
 ## Known issues
 
+### Interface locking
+
+ * **Symptom:** Inconsistent implementation of exclusive control interface locking.
+ * **Replication:** After LXI control attempting to use most front panel inputs will generate an on-screen error. However, channel activation/deactivation buttons still function.
+ * **Impact:** May present a danger to reliable testing in some scenarios.
+ * **Affected devices**:
+   * __DP832__: `RIGOL TECHNOLOGIES,DP832,x,00.01.16`
+
 ### Ethernet latency
 
  * **Symptom:** Ethernet latency spikes by 30-50ms regularly.
