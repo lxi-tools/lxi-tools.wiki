@@ -1,3 +1,7 @@
+## Official documentation
+
+ * [DS1000Z Programming Guide](https://int.rigol.com/Public/Uploads/uploadfile/files/ftp/DS/%E6%89%8B%E5%86%8C/DS1000Z/EN/DS1000Z_ProgrammingGuide_EN.pdf) (English)
+
 ## Known issues
 
 ### Broken routing table and LAN configuration
