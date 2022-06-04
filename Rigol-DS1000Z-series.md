@@ -3,7 +3,7 @@
 ### Broken routing table and LAN configuration
 
  * **Symptom**: It is not possible to have no IP or gateway address specified. Specifying `0.0.0.0` and `Manual IP` will result in the device storing and retrieving `0.0.0.1` instead, then constantly repeating ARP requests to the network for `0.0.0.1`.
- * **Symptom**: If `127.0.0.1` or a similar unspecified gateway address is specified, the system will place spurious ARP requests for those IPs on the LAN.
+ * **Symptom**: If `127.0.0.1` or a similar unspecified gateway address is specified, the system will place spurious ARP requests for those unroutable IPs on the LAN.
  * **Solution:** None are known. Perhaps Rigol will fix in future firmware.
  * **Affected devices:**
    * __DS1074Z+__: `RIGOL TECHNOLOGIES,DS1104Z Plus,x,00.04.05.SP2` (Board version 2.1.4)
