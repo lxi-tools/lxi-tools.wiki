@@ -12,6 +12,8 @@ In practice, this consists of device discovery, querying and programming.
 
 Querying and programming occurs over various carrier protocols (such as [VXI-11](http://www.vxibus.org/specifications.html) or [HiSLIP](https://en.wikipedia.org/wiki/High_Speed_LAN_Instrument_Protocol)) that encapsulate [SCPI](https://en.wikipedia.org/wiki/Standard_Commands_for_Programmable_Instruments), a simple family of text-based protocols with very poor standardization across vendors (see [SCPI-1999 specification](https://www.ivifoundation.org/docs/scpi-99.pdf)).
 
+Note that while SCPI was historically often used across alternate (non-ethernet) interfaces, such as [IEEE-488](https://en.wikipedia.org/wiki/IEEE-488).1 (GPIB), [RS-232](https://en.wikipedia.org/wiki/RS-232), [RS-422](https://en.wikipedia.org/wiki/RS-422), and [USB](https://en.wikipedia.org/wiki/Universal_Serial_Bus), lxi-tools only supports LXI communication which by definition occurs via ethernet. Ethernet is superior to the alternate buses in that it provides higher signal integrity, supports longer cable runs, is cheaper, is ubiquitous, and LXI being based upon [TCP/IP](https://en.wikipedia.org/wiki/Internet_protocol_suite) supports global routing so your instruments can be located in other rooms, buildings, cities or countries.
+
 ## Additional instrument information
 
 Organised by manufacturer and product series.
