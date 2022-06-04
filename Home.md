@@ -4,6 +4,14 @@ Welcome to the **[lxi-tools](https://github.com/lxi-tools/lxi-tools/)** wiki!
 
 Any LXI certified or compatible device *should* work with **lxi-tools**. For reports of successfully tested devices, please refer to the [tested instruments list](https://github.com/lxi-tools/lxi-tools/#4-tested-instruments). 
 
+## Background information
+
+[LXI](https://en.wikipedia.org/wiki/LAN_eXtensions_for_Instrumentation) is a standard for the programming of test instruments across [ethernet](https://en.wikipedia.org/wiki/Ethernet).
+
+In practice, this consists of device discovery, querying and programming.
+
+Querying and programming occurs over various carrier protocols (such as [VXI-11](http://www.vxibus.org/specifications.html) or [HiSLIP](https://en.wikipedia.org/wiki/High_Speed_LAN_Instrument_Protocol)) that encapsulate [SCPI](https://en.wikipedia.org/wiki/Standard_Commands_for_Programmable_Instruments), a simple family of text-based protocols with very poor standardization across vendors (see [SCPI-1999 specification](https://www.ivifoundation.org/docs/scpi-99.pdf)).
+
 ## Additional instrument information
 
 Organised by manufacturer and product series.
@@ -60,3 +68,16 @@ Organised by manufacturer and product series.
  * [SDS2000X series](https://github.com/lxi-tools/lxi-tools/wiki/Siglent-SDS2000X-series)
  * [SHS800 series](https://github.com/lxi-tools/lxi-tools/wiki/Siglent-SHS800-series)
  * [SPD3303X series](https://github.com/lxi-tools/lxi-tools/wiki/Siglent-SPD3303X-series)
+
+### Undocumented, old or unsupported instruments
+
+If you cannot find documentation on an instrument, you could try the following:
+ * Obtain a vendor driver or driver-shim. For example, IVI appears to be some sort of thin windows library API to SCPI translation layer and there is a [list of official IVI drivers](https://www.ivifoundation.org/registered_drivers/driver_registry.aspx) that may provide clues as to how to obtain commercial driver software for those instruments.
+   * Analyse windows driver software directly (for example using `strings`, a dissassembly or resource extraction tool such as `dumpbin /SECTION:.text /DISASM target.dll > strings.txt`, or a [disassembler](https://en.wikipedia.org/wiki/Disassembler))
+   * Capture communication between the instrument and commercial driver GUIs or IVI drivers using a tool like [Wireshark](https://www.wireshark.org/) or [tcpdump](https://github.com/the-tcpdump-group/tcpdump)
+ * Analyse device firmware directly, for example using [binwalk](https://github.com/ReFirmLabs/binwalk)
+   * Most vendors provide firmware downloads from their websites
+   * If you have an old or unsupported device, you can [attempt to extract the firmware directly](https://embeddedbits.org/2020-02-20-extracting-firmware-from-devices-using-jtag/)
+ * Analyze similar devices and look for similar command patterns
+
+Should you have success breathing life in to undocumented, old or unsupported instruments, please consider sharing your knowledge in this wiki.
