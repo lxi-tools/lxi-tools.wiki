@@ -76,7 +76,7 @@ Organised by manufacturer and product series.
 If you cannot find documentation on an instrument, you could try the following:
  * **Obtain a vendor driver or driver-shim**. For example, IVI appears to be some sort of thin windows library API to SCPI translation layer and there is a [list of official IVI drivers](https://www.ivifoundation.org/registered_drivers/driver_registry.aspx) that may provide clues as to how to obtain commercial driver software for those instruments.
    * **Analyse windows driver software directly** (for example using `strings`, a dissassembly or resource extraction tool such as `dumpbin /SECTION:.text /DISASM target.dll > strings.txt`, or a [disassembler](https://en.wikipedia.org/wiki/Disassembler))
-   * Capture communication between the instrument and commercial driver GUIs or IVI drivers using a tool like [Wireshark](https://www.wireshark.org/) or [tcpdump](https://github.com/the-tcpdump-group/tcpdump)
+   * **Capture communication between the instrument and commercial driver GUIs or IVI drivers** using a tool like [Wireshark](https://www.wireshark.org/) or [tcpdump](https://github.com/the-tcpdump-group/tcpdump)
  * **Analyse device firmware directly**, for example using [binwalk](https://github.com/ReFirmLabs/binwalk)
    * Most vendors provide firmware downloads from their websites
    * If you have an old or unsupported device, you can [attempt to extract the firmware directly](https://embeddedbits.org/2020-02-20-extracting-firmware-from-devices-using-jtag/)
