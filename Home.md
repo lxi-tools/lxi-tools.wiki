@@ -10,7 +10,7 @@ Any LXI certified or compatible device *should* work with **lxi-tools**. For rep
 
 In practice, this consists of device discovery, querying and programming.
 
-Discovery occurs via either [MDNS](https://en.wikipedia.org/wiki/Multicast_DNS) (preferred and faster method; [reference implementation](https://www.lxistandard.org/Resources/LXIDiscoveryTool.aspx); in the market since 2008) or via the older [VXI-11](http://www.vxibus.org/specifications.html) (2000) protocol.
+In **lxi-tools** discovery occurs via [liblxi](https://github.com/lxi-tools/liblxi) which can use either [MDNS](https://en.wikipedia.org/wiki/Multicast_DNS) (preferred and faster method; [reference implementation](https://www.lxistandard.org/Resources/LXIDiscoveryTool.aspx); in the market since 2008) or the older [VXI-11](http://www.vxibus.org/specifications.html) (2000) protocol.
 
 Querying and programming occurs over various carrier protocols (such as raw [TCP](https://en.wikipedia.org/wiki/Transmission_Control_Protocol), [VXI-11 TCP](http://www.vxibus.org/specifications.html) or &mdash; [not yet supported](https://github.com/lxi-tools/libhislip) &mdash; [HiSLIP](https://en.wikipedia.org/wiki/High_Speed_LAN_Instrument_Protocol)) that encapsulate [SCPI](https://en.wikipedia.org/wiki/Standard_Commands_for_Programmable_Instruments), a relatively ill-defined family of simple text-based protocols with very poor standardization across vendors (see [SCPI-1999 specification](https://www.ivifoundation.org/docs/scpi-99.pdf)). Areas where vendors tend to differ include fundamental areas such as channel specification, device modes and channel states.
 
