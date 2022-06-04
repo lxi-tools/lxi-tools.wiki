@@ -1,6 +1,6 @@
 ## Known issues
 
-### Broken routing implementation
+### Broken routing table and LAN configuration
 
  * **Symptom**: It is not possible to have no IP or gateway address specified. Specifying `0.0.0.0` and `Manual IP` will result in the device storing and retrieving `0.0.0.1` instead, then constantly repeating ARP requests to the network for `0.0.0.1`.
  * **Symptom**: If `127.0.0.1` or a similar unspecified gateway address is specified, the system will place spurious ARP requests for those IPs on the LAN.
