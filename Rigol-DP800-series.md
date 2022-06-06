@@ -1,5 +1,7 @@
 ## Known issues
 
+See also [this page on EEVBlog](https://www.eevblog.com/forum/testgear/rigol-dp832-firmware-updates-and-bug-list/).
+
 ### Interface locking
 
  * **Symptom:** Inconsistent implementation of exclusive control interface locking.
@@ -14,6 +16,15 @@
  * **Replicate:** `ping -i 0.2 ${psu-ip}`
  * **Solution:** None found.
  * **Hypothesis:** System firmware includes interrupt-driven housekeeping routines that periodically block the rapid servicing of ethernet traffic.
+ * **Affected devices:**
+   * __DP832__: `RIGOL TECHNOLOGIES,DP832,x,00.01.16`
+
+### Low voltage and current update frequency
+
+ * **Symptom:** While voltage and current figures can be retrieved from the unit via LXI at higher frequencies, their actual update frequency remains around 2-3Hz
+ * **Replicate:** Repeat SCPI commands and note frequency of updates to value.
+ * **Solution:** Possibly the analysis (dump file to storage) feature may work around this.
+ * **Hypothesis:** System firmware is cycle-constrained or value is being copied from those calculated for the on-screen display which are staggered for legibility.
  * **Affected devices:**
    * __DP832__: `RIGOL TECHNOLOGIES,DP832,x,00.01.16`
 
@@ -389,3 +400,39 @@
 016E - LOCal            LOC         :RECAll:LOCal
 016F - EXTErnal         EXTE        :RECAll:EXTErnal
 ```
+
+## Firmware versions
+
+List from [here](https://www.eevblog.com/forum/testgear/rigol-dp832-firmware-updates-and-bug-list/msg361709/#msg361709).
+
+ * 00.01.01.02.04, bootloader 01.05  (released: 12/13/2012)
+ * 00.01.02.00.03, bootloader 01.05  (released: 01/31/2013)
+ * 00.01.03.00.02, bootloader 01.05  (released: 03/18/2013)
+ * 00.01.04.00.02, bootloader 01.05  (released: 05/23/2013)
+ * 00.01.05.00.00, bootloader 01.05  (released: 06/27/2013)
+ * 00.01.06.00.00, bootloader 01.05  (released: 07/24/2013)
+ * 00.01.08.00.02, bootloader 01.05  (released: 11/06/2013)
+ * 00.01.09.00.01, bootloader 01.06  (released: 01/16/2014)
+ * 00.01.10.00.03, bootloader 01.09  (released: 05/09/2014)
+ * 00.01.11.00.00, bootloader 01.09  (released: 07/08/2014)
+ * 00.01.13.00.01, bootloader 01.09  (released: 11/18/2014)
+ * [00.01.14.00.03, bootloader 01.09](https://www.eevblog.com/forum/testgear/rigol-dp832-firmware-updates-and-bug-list/?action=dlattach;attach=1097838)  (released: 04/24/2015)
+ * [00.01.16.00.02](https://www.eevblog.com/forum/testgear/rigol-dp832-firmware-updates-and-bug-list/msg3139356/#msg3139356), bootloader 01.09  (released: ??/??/2019)
+
+## Firmware upgrade process
+
+Adapted from [here](https://www.eevblog.com/forum/testgear/rigol-dp832-firmware-updates-and-bug-list/msg3104482/#msg3104482).
+
+ * Find a USB stick it likes, either plug them in until it recognizes one or reformat one.
+   * The pickiness may be due to:
+     * The filesystem flashed to the USB drive.
+       * Prefer FAT32, not NTFS.
+     * The partioning table type on the USB drive.
+       * Prefer MBR, not GPT/GUID.
+ * Unplug the USB and copy the firmware `.GEL` file to it.
+ * Turn it off, turn it on, then when seeing the Rigol graphic press and hold the HELP button.
+   * The device will prompt to plug in the USB stick, plug it in.
+   * Update occurs.  At the end it says to power cycle, but if you wait, it will reboot itself.
+     * I had to set mine back to English language.
+     * Now you can press HELP, HELP and upgrade the power boards.  First m4, m2, m1 and then m4, m2, m2.
+ * Reboot the whole thing.
