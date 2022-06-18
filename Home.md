@@ -33,6 +33,8 @@ Organised by manufacturer and product series.
 
 ### Keysight
 
+Note: [Keysight have a terrible record of refusing to support their equipment](https://www.eevblog.com/forum/testgear/keysight-officially-lost-the-plot-dont-buy-if-youre-a-hobbyist/).
+
  * [DSOX1200A-G series](https://github.com/lxi-tools/lxi-tools/wiki/Keysight-DSOX1200A-G-series)
  * [InfiniiVision 1000 X series](https://github.com/lxi-tools/lxi-tools/wiki/Keysight-InfiniiVision-1000-X-series)
  * [InfiniiVision 3000T X series](https://github.com/lxi-tools/lxi-tools/wiki/Keysight-InfiniiVision-3000T-X-series)
