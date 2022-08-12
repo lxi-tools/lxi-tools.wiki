@@ -1,6 +1,7 @@
 ## Known issues
 
- * None reported. Feel free to add your own observations.
+ * does not get discovered by `lxi discover`
+ 
 
 ## SCPI commands
 
