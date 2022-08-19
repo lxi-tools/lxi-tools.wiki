@@ -4,6 +4,15 @@
 
 ## Known issues
 
+### Decodes cannot be fetched via LXI
+
+ * **Symptom**: There does not appear to be a method for obtaining Math based decodes over LXI, which makes analysis of longer sequences tedious.
+ * **Workaround**: 
+   * On-device: Significant scrolling required on-screen, manual compilation of strings.
+   * Alterative device: Use a logic analyzer instead.
+ * **Affected devices:**
+   * __DS1074Z+__: `RIGOL TECHNOLOGIES,DS1104Z Plus,x,00.04.05.SP2` (Board version 2.1.4)
+
 ### Broken routing table and LAN configuration
 
  * **Symptom**: It is not possible to have no IP or gateway address specified. Specifying `0.0.0.0` and `Manual IP` will result in the device storing and retrieving `0.0.0.1` instead, then constantly repeating ARP requests to the network for `0.0.0.1`.
