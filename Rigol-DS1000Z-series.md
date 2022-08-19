@@ -10,6 +10,7 @@
  * **Workaround**: 
    * On-device: Significant scrolling required on-screen, manual compilation of strings.
    * Alterative device: Use a logic analyzer instead.
+ * **Solution:** None are known. Perhaps Rigol will fix in future firmware.
  * **Affected devices:**
    * __DS1074Z+__: `RIGOL TECHNOLOGIES,DS1104Z Plus,x,00.04.05.SP2` (Board version 2.1.4)
 
