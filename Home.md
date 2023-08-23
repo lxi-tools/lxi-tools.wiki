@@ -70,7 +70,7 @@ Note: [Keysight have a terrible record of refusing to support their equipment](h
 
  * [SDG5000 series](https://github.com/lxi-tools/lxi-tools/wiki/Siglent-SDG5000-series)
  * [SDM3045X series](https://github.com/lxi-tools/lxi-tools/wiki/Siglent-SDM3045X-series)
- * [SDM3055-SC series](https://github.com/lxi-tools/lxi-tools/wiki/Siglent-SDM-3055-SC)
+ * [SDM3055-SC series](https://github.com/lxi-tools/lxi-tools/wiki/Siglent-SDM-3055%E2%80%90SC)
  * [SDS1000CML-CNL series](https://github.com/lxi-tools/lxi-tools/wiki/Siglent-SDS1000CML-CNL-series)
  * [SDS2000X series](https://github.com/lxi-tools/lxi-tools/wiki/Siglent-SDS2000X-series)
  * [SHS800 series](https://github.com/lxi-tools/lxi-tools/wiki/Siglent-SHS800-series)
