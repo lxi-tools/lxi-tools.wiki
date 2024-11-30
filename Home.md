@@ -88,3 +88,7 @@ If you cannot find documentation on an instrument, you could try the following:
  * **Analyze similar devices** and look for similar command patterns
 
 Should you have success breathing life in to undocumented, old or unsupported instruments, please consider sharing your knowledge in this wiki.
+
+### Pre-LXI equipment
+
+ * If you are interested in capturing screenshots from older gear that doesn't support LXI, check out [making screenshots of test equipment old and new](https://tomverbeure.github.io/2024/11/29/Making-Screenshots-of-Test-Equipment.html).
